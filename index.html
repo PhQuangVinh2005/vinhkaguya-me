@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#020711" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Phạm Quang Vinh | AI Engineer & Data Scientist</title>
+    <meta name="description" content="Portfolio của Phạm Quang Vinh, AI Engineer chuyên về LLM & Agentic RAG, Multi-Agent Systems, Speech AI & Computer Vision." />
+    <meta name="keywords" content="Phạm Quang Vinh, Pham Quang Vinh, AI Engineer, Data Scientist, Agentic RAG, LangGraph, Langfuse, LLM, Speech ASR, USTH, Hanoi Vietnam" />
+    <meta name="author" content="Phạm Quang Vinh" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="language" content="Vietnamese" />
+
+    <link rel="icon" type="image/png" href="/assets/portfolio/logo-pv.png" />
+    <link rel="apple-touch-icon" href="/assets/portfolio/logo-pv.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem("portfolio-theme");
+          var theme = savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
+          document.documentElement.setAttribute("data-theme", theme);
+          var urlLanguage = new URLSearchParams(window.location.search).get("lang");
+          var savedLanguage = localStorage.getItem("portfolio-language");
+          var language =
+            urlLanguage === "en" || urlLanguage === "vi"
+              ? urlLanguage
+              : savedLanguage === "en" || savedLanguage === "vi"
+                ? savedLanguage
+                : "vi";
+          document.documentElement.lang = language;
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "dark");
+          document.documentElement.lang = "vi";
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

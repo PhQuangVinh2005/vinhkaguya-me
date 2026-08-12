@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Build logs and temp files
+*.log
+.DS_Store
+.env
+.env.local
+
+# Python temp files
+__pycache__/
+*.pyc
